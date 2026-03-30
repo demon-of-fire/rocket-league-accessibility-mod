@@ -1,0 +1,11 @@
+pynput
+mss
+Pillow
+opencv-python
+numpy
+sounddevice
+easyocr
+transformers==4.46.3
+timm
+einops
+torch

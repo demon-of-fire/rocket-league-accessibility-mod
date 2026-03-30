@@ -1,0 +1,26 @@
+# Build artifacts
+*.exe
+build/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller
+*.spec.bak
+
+# Debug output
+debug_*.png
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# OS files
+Thumbs.db
+.DS_Store
